@@ -1,0 +1,38 @@
+.title {
+  margin: 0 0 var(--space-8);
+}
+
+.grid {
+  margin-top: var(--space-6);
+}
+
+.card {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: var(--space-20);
+}
+
+.link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  min-height: inherit;
+  color: inherit;
+  transition: opacity var(--motion-duration-fast) var(--motion-ease-default);
+}
+
+.link:hover {
+  opacity: 0.8;
+}
+
+.logo {
+  width: auto;
+  max-height: var(--space-10);
+  object-fit: contain;
+}
+
+.name {
+  font-weight: var(--text-weight-medium);
+}

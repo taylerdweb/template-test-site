@@ -1,0 +1,49 @@
+.header {
+  margin-bottom: var(--space-8);
+  max-width: var(--container-narrow);
+}
+
+.title {
+  margin: 0 0 var(--space-2);
+}
+
+.subtitle {
+  margin: 0;
+}
+
+.grid {
+  margin-top: var(--space-6);
+}
+
+.card {
+  padding: var(--space-6);
+  background: var(--color-surface-default);
+  border: 1px solid var(--color-border-default);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+}
+
+.themeMuted .card,
+.themeBase .card {
+  background: var(--color-surface-elevated);
+}
+
+.themeInverse .card {
+  background: var(--color-surface-muted);
+  border-color: var(--color-border-strong);
+}
+
+.icon {
+  display: inline-block;
+  margin-bottom: var(--space-3);
+  font-size: var(--text-size-2xl);
+  line-height: 1;
+}
+
+.cardTitle {
+  margin: 0 0 var(--space-2);
+}
+
+.cardDesc {
+  margin: 0;
+}

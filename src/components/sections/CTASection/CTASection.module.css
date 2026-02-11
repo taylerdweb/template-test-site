@@ -1,0 +1,13 @@
+.content {
+  max-width: var(--container-narrow);
+  margin: 0 auto;
+  text-align: center;
+}
+
+.title {
+  margin: 0 0 var(--space-4);
+}
+
+.subtitle {
+  margin: 0;
+}

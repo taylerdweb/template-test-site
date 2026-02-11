@@ -1,0 +1,17 @@
+.title {
+  margin: 0 0 var(--space-8);
+}
+
+.accordionWrap {
+  max-width: var(--container-narrow);
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.answer {
+  margin: 0;
+  font-family: var(--font-sans);
+  font-size: var(--text-size-sm);
+  line-height: var(--line-height-relaxed);
+  color: var(--color-text-default);
+}

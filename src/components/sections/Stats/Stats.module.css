@@ -1,0 +1,26 @@
+.title {
+  margin: 0 0 var(--space-8);
+}
+
+.grid {
+  margin-top: var(--space-4);
+}
+
+.stat {
+  text-align: center;
+  padding: var(--space-4);
+}
+
+.value {
+  display: block;
+  font-family: var(--font-sans);
+  font-size: var(--text-size-3xl);
+  font-weight: var(--text-weight-bold);
+  line-height: var(--line-height-tight);
+  color: var(--color-text-default);
+  margin-bottom: var(--space-1);
+}
+
+.label {
+  margin: 0;
+}

@@ -1,0 +1,61 @@
+.section {
+  font-family: var(--font-sans);
+}
+
+.inner {
+  max-width: var(--container-default);
+  margin: 0 auto;
+  padding-left: var(--section-padding-inline-sm);
+  padding-right: var(--section-padding-inline-sm);
+}
+
+@media (min-width: 768px) {
+  .inner {
+    padding-left: var(--section-padding-inline-md);
+    padding-right: var(--section-padding-inline-md);
+  }
+}
+
+@media (min-width: 1024px) {
+  .inner {
+    padding-left: var(--section-padding-inline-lg);
+    padding-right: var(--section-padding-inline-lg);
+  }
+}
+
+.theme-base {
+  background: var(--color-surface-default);
+  color: var(--color-text-default);
+}
+
+.theme-muted {
+  background: var(--color-surface-muted);
+  color: var(--color-text-default);
+}
+
+.theme-inverse {
+  background: var(--color-text-default);
+  color: var(--color-text-inverse);
+}
+
+.paddingY-tight {
+  padding-top: var(--section-padding-block-sm);
+  padding-bottom: var(--section-padding-block-sm);
+}
+
+.paddingY-normal {
+  padding-top: var(--section-padding-block-md);
+  padding-bottom: var(--section-padding-block-md);
+}
+
+.paddingY-loose {
+  padding-top: var(--section-padding-block-lg);
+  padding-bottom: var(--section-padding-block-lg);
+}
+
+.ctas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--gap-md);
+  margin-top: var(--space-6);
+}

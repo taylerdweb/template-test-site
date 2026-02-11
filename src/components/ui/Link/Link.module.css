@@ -1,0 +1,33 @@
+.link {
+  font-family: var(--font-sans);
+  text-underline-offset: 2px;
+  transition: color var(--motion-duration-fast) var(--motion-ease-default);
+}
+
+.link:hover {
+  text-decoration: underline;
+}
+
+.default {
+  color: var(--color-button-link-text);
+}
+
+.default:hover {
+  color: var(--color-button-link-hover);
+}
+
+.subtle {
+  color: var(--color-text-muted);
+}
+
+.subtle:hover {
+  color: var(--color-text-default);
+}
+
+.inverse {
+  color: var(--color-text-inverse);
+}
+
+.inverse:hover {
+  opacity: 0.9;
+}

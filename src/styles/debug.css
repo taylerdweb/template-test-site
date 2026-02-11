@@ -1,0 +1,81 @@
+/**
+ * Debug mode: grid overlay (12 col), outlines, breakpoint indicator.
+ * Enabled when [data-debug-ui="true"] on html (via ?debug=1 or NEXT_PUBLIC_DEBUG_UI=1).
+ */
+
+/* 12-column grid overlay — aligned to container, only when debug enabled */
+[data-debug-ui="true"] .debug-grid-overlay {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: var(--z-debug);
+  width: 100%;
+  max-width: var(--container-default);
+  margin: 0 auto;
+  padding: 0 var(--section-padding-inline-sm);
+  box-sizing: content-box;
+  /* 12 columns: vertical line at end of each column+gap period */
+  background-image: linear-gradient(
+    to right,
+    transparent calc(100% - 1px),
+    rgba(255, 0, 0, 0.12) calc(100% - 1px),
+    rgba(255, 0, 0, 0.12) 100%
+  );
+  background-size: calc((100% - 11 * var(--space-4)) / 12 + var(--space-4)) 100%;
+  background-repeat: repeat-x;
+}
+
+@media (min-width: 768px) {
+  [data-debug-ui="true"] .debug-grid-overlay {
+    padding: 0 var(--section-padding-inline-md);
+  }
+}
+
+@media (min-width: 1024px) {
+  [data-debug-ui="true"] .debug-grid-overlay {
+    padding: 0 var(--section-padding-inline-lg);
+  }
+}
+
+/* Outlines for common elements when debug is on */
+[data-debug-ui="true"] [class*="Container"],
+[data-debug-ui="true"] [class*="container"] {
+  outline: 2px dashed rgba(59, 130, 246, 0.6);
+  outline-offset: -1px;
+}
+
+[data-debug-ui="true"] section,
+[data-debug-ui="true"] [class*="Section"] {
+  outline: 2px dashed rgba(34, 197, 94, 0.6);
+  outline-offset: -1px;
+}
+
+[data-debug-ui="true"] [class*="Card"],
+[data-debug-ui="true"] [class*="card"] {
+  outline: 2px dashed rgba(168, 85, 247, 0.6);
+  outline-offset: -1px;
+}
+
+[data-debug-ui="true"] button,
+[data-debug-ui="true"] [class*="Button"],
+[data-debug-ui="true"] [role="button"] {
+  outline: 2px dashed rgba(234, 179, 8, 0.8);
+  outline-offset: 1px;
+}
+
+/* Breakpoint indicator — bottom-left */
+[data-debug-ui="true"] .debug-breakpoint-badge {
+  position: fixed;
+  bottom: var(--space-2);
+  left: var(--space-2);
+  z-index: var(--z-debug);
+  padding: var(--space-1) var(--space-2);
+  font-family: var(--font-mono);
+  font-size: var(--text-size-xs);
+  font-weight: var(--text-weight-medium);
+  color: var(--color-text-inverse);
+  background: var(--color-text-default);
+  border-radius: var(--radius-sm);
+  opacity: 0.95;
+  box-shadow: var(--shadow-md);
+}

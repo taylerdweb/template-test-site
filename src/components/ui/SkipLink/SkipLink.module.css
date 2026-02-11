@@ -1,0 +1,20 @@
+.skipLink {
+  position: absolute;
+  top: var(--space-2);
+  left: var(--space-2);
+  z-index: var(--z-dropdown);
+  padding: var(--space-2) var(--space-4);
+  font-size: var(--text-size-sm);
+  font-weight: var(--text-weight-medium);
+  color: var(--color-button-primary-text);
+  background: var(--color-button-primary-bg);
+  border-radius: var(--radius-md);
+  transform: translateY(-200%);
+  transition: transform var(--motion-duration-normal) var(--motion-ease-default);
+}
+
+.skipLink:focus {
+  transform: translateY(0);
+  outline: 2px solid var(--color-focus-ring);
+  outline-offset: 2px;
+}

@@ -1,0 +1,37 @@
+.container {
+  width: 100%;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: var(--section-padding-inline-sm);
+  padding-right: var(--section-padding-inline-sm);
+}
+
+@media (min-width: 768px) {
+  .container {
+    padding-left: var(--section-padding-inline-md);
+    padding-right: var(--section-padding-inline-md);
+  }
+}
+
+@media (min-width: 1024px) {
+  .container {
+    padding-left: var(--section-padding-inline-lg);
+    padding-right: var(--section-padding-inline-lg);
+  }
+}
+
+.sm {
+  max-width: var(--container-narrow);
+}
+
+.md {
+  max-width: var(--container-default);
+}
+
+.lg {
+  max-width: var(--container-wide);
+}
+
+.xl {
+  max-width: var(--container-xl);
+}

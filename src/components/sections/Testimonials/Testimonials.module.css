@@ -1,0 +1,59 @@
+.title {
+  margin: 0 0 var(--space-8);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--gap-lg);
+  margin-top: var(--space-6);
+}
+
+@media (min-width: 768px) {
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.card {
+  height: 100%;
+}
+
+.quote {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  height: 100%;
+}
+
+.quoteText {
+  flex: 1;
+  margin: 0;
+  font-style: italic;
+  line-height: var(--line-height-relaxed);
+}
+
+.footer {
+  margin-top: auto;
+}
+
+.author {
+  display: block;
+  font-family: var(--font-sans);
+  font-size: var(--text-size-sm);
+  font-weight: var(--text-weight-semibold);
+  font-style: normal;
+  color: var(--color-text-default);
+}
+
+.role {
+  display: block;
+  margin-top: var(--space-1);
+}

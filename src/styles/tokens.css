@@ -1,0 +1,155 @@
+/**
+ * Design token names (CSS custom properties).
+ * Values are set in theme.css — replace theme.css per client to rebrand.
+ */
+
+:root {
+  /* ─── Colors (semantic) ─── */
+  --color-surface-default: initial;
+  --color-surface-muted: initial;
+  --color-surface-elevated: initial;
+  --color-text-default: initial;
+  --color-text-muted: initial;
+  --color-text-inverse: initial;
+  --color-border-default: initial;
+  --color-border-strong: initial;
+  --color-focus-ring: initial;
+  --color-overlay: initial;
+  --color-status-success: initial;
+  --color-status-warning: initial;
+  --color-status-error: initial;
+  --color-status-info: initial;
+  --color-button-primary-bg: initial;
+  --color-button-primary-text: initial;
+  --color-button-primary-hover: initial;
+  --color-button-secondary-bg: initial;
+  --color-button-secondary-text: initial;
+  --color-button-secondary-border: initial;
+  --color-button-secondary-hover: initial;
+  --color-button-tertiary-bg: initial;
+  --color-button-tertiary-text: initial;
+  --color-button-tertiary-hover: initial;
+  --color-button-ghost-bg: initial;
+  --color-button-ghost-text: initial;
+  --color-button-ghost-hover: initial;
+  --color-button-link-text: initial;
+  --color-button-link-hover: initial;
+  --color-badge-neutral-bg: initial;
+  --color-badge-neutral-text: initial;
+  --color-badge-brand-bg: initial;
+  --color-badge-brand-text: initial;
+  --color-badge-success-bg: initial;
+  --color-badge-success-text: initial;
+  --color-badge-warning-bg: initial;
+  --color-badge-warning-text: initial;
+  --color-badge-danger-bg: initial;
+  --color-badge-danger-text: initial;
+  --color-alert-info-bg: initial;
+  --color-alert-info-border: initial;
+  --color-alert-info-text: initial;
+  --color-alert-success-bg: initial;
+  --color-alert-success-border: initial;
+  --color-alert-success-text: initial;
+  --color-alert-warning-bg: initial;
+  --color-alert-warning-border: initial;
+  --color-alert-warning-text: initial;
+  --color-alert-danger-bg: initial;
+  --color-alert-danger-border: initial;
+  --color-alert-danger-text: initial;
+  --color-input-bg: initial;
+  --color-input-border: initial;
+  --color-input-text: initial;
+  --color-input-placeholder: initial;
+
+  /* ─── Typography ─── */
+  --font-sans: initial;
+  --font-serif: initial;
+  --font-mono: initial;
+  --text-size-xs: initial;
+  --text-size-sm: initial;
+  --text-size-base: initial;
+  --text-size-lg: initial;
+  --text-size-xl: initial;
+  --text-size-2xl: initial;
+  --text-size-3xl: initial;
+  --text-size-4xl: initial;
+  --line-height-tight: initial;
+  --line-height-snug: initial;
+  --line-height-normal: initial;
+  --line-height-relaxed: initial;
+  --letter-spacing-tight: initial;
+  --letter-spacing-normal: initial;
+  --letter-spacing-wide: initial;
+  --text-weight-normal: initial;
+  --text-weight-medium: initial;
+  --text-weight-semibold: initial;
+  --text-weight-bold: initial;
+
+  /* ─── Spacing scale (rem) ─── */
+  --space-0: initial;
+  --space-1: initial;
+  --space-2: initial;
+  --space-3: initial;
+  --space-4: initial;
+  --space-5: initial;
+  --space-6: initial;
+  --space-8: initial;
+  --space-10: initial;
+  --space-12: initial;
+  --space-16: initial;
+  --space-20: initial;
+  --space-24: initial;
+  --space-32: initial;
+
+  /* ─── Radii ─── */
+  --radius-none: initial;
+  --radius-sm: initial;
+  --radius-md: initial;
+  --radius-lg: initial;
+  --radius-full: initial;
+
+  /* ─── Shadows (max 3) ─── */
+  --shadow-sm: initial;
+  --shadow-md: initial;
+  --shadow-lg: initial;
+
+  /* ─── Z-index ─── */
+  --z-below: initial;
+  --z-default: initial;
+  --z-sticky: initial;
+  --z-dropdown: initial;
+  --z-overlay: initial;
+  --z-modal: initial;
+  --z-tooltip: initial;
+  --z-debug: initial;
+
+  /* ─── Motion ─── */
+  --motion-duration-instant: initial;
+  --motion-duration-fast: initial;
+  --motion-duration-normal: initial;
+  --motion-duration-slow: initial;
+  --motion-ease-default: initial;
+  --motion-ease-in: initial;
+  --motion-ease-out: initial;
+  --motion-ease-in-out: initial;
+
+  /* ─── Breakpoints & layout ─── */
+  --breakpoint-sm: 360px;
+  --breakpoint-md: 768px;
+  --breakpoint-lg: 1024px;
+  --container-narrow: initial;
+  --container-default: initial;
+  --container-wide: initial;
+  --container-xl: initial;
+  --gap-xs: initial;
+  --gap-sm: initial;
+  --gap-md: initial;
+  --gap-lg: initial;
+  --gap-xl: initial;
+  --section-padding-block-sm: initial;
+  --section-padding-block-md: initial;
+  --section-padding-block-lg: initial;
+  --section-padding-inline-sm: initial;
+  --section-padding-inline-md: initial;
+  --section-padding-inline-lg: initial;
+}
